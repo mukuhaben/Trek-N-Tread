@@ -19,12 +19,11 @@
         <ul class="nav-links">
           <li><a href="#home">Home</a></li>
           <li><a href="#about">About Us</a></li>
+
           <li class="dropdown">
             <div class="dropdown-trigger">
               <a href="#activities" class="dropdown-link">Activities</a>
-              <button class="dropdown-toggle" aria-label="Open activities menu">
-                ▾
-              </button>
+              <button class="dropdown-toggle" aria-label="Open activities menu">▾</button>
             </div>
 
             <ul class="dropdown-menu">
@@ -34,15 +33,9 @@
             </ul>
           </li>
 
-
           <li><a href="#contact">Contact</a></li>
         </ul>
       </nav>
-
-      <!-- DESKTOP CTA -->
-      <button class="cta-btn desktop-cta" id="bookAdventureBtn">
-        <a href="#">Book Adventure</a>
-      </button>
 
       <!-- HAMBURGER -->
       <div class="hamburger" id="hamburger">
@@ -55,20 +48,16 @@
 
   <!-- MOBILE MENU -->
   <div class="mobile-menu" id="mobileMenu">
-      <!-- CLOSE BUTTON -->
     <button class="mobile-close" aria-label="Close menu">&times;</button>
+
     <ul>
       <li><a href="#home" class="mobile-link">Home</a></li>
       <li><a href="#about" class="mobile-link">About Us</a></li>
 
       <li class="mobile-dropdown">
-
         <div class="mobile-dropdown-trigger">
           <a href="#activities" class="mobile-dropdown-link">Activities</a>
-
-          <button class="mobile-dropdown-toggle" aria-label="Open activities menu">
-            ▾
-          </button>
+          <button class="mobile-dropdown-toggle" aria-label="Open activities menu">▾</button>
         </div>
 
         <ul class="mobile-dropdown-menu">
@@ -76,16 +65,9 @@
           <li><a href="hiking.html">Hiking</a></li>
           <li><a href="team-building.html">Team Building</a></li>
         </ul>
-
       </li>
-      
-      <li><a href="#contact" class="mobile-link">Contact</a></li>
 
-      <!--<li>
-        <button class="cta-btn mobile-link" id="mobileBookBtn">
-          <a href="booking.html">Book Adventure</a>
-        </button>
-      </li>-->
+      <li><a href="#contact" class="mobile-link">Contact</a></li>
     </ul>
   </div>
 
@@ -103,11 +85,9 @@
         experiences across Africa's most stunning landscapes.
       </p>
 
-      
       <div class="hero-actions">
-       <a href="#" class="primary-btn" id="heroBookBtn">Start Your Journey</a>
+        <button class="primary-btn" id="heroBookBtn">Start Your Journey</button>
         <a href="#activities" class="secondary-btn">Explore Activities</a>
-      
       </div>
     </div>
   </section>
@@ -116,220 +96,118 @@
   <div class="booking-popup" id="bookingPopup">
     <div class="popup-content">
       <span class="close-popup" id="closePopup">&times;</span>
-       <a href="#">Book an Adventure</a>
+
+      <h3>Choose Your Adventure</h3>
+
+      <div class="popup-actions">
+        <a href="biking.html" class="popup-btn">🚴 Biking</a>
+        <a href="hiking.html" class="popup-btn secondary">🥾 Hiking</a>
+      </div>
     </div>
   </div>
 
-   <!------About Us---------------->
-<section class="about-section" id="about">
-  <div class="section-container">
+  <!------ About Us ---------------->
+  <section class="about-section" id="about">
+    <div class="section-container">
+      <h2 class="section-title">Who Are We?</h2>
 
-    <h2 class="section-title">Who Are We?</h2>
-
-    <p class="about-text">
-      Trek & Tread Africa is an adventure-driven company dedicated to creating unforgettable
-      biking, hiking, and team-building experiences across Africa’s most breathtaking landscapes.
-      We blend exploration, wellness, and human connection to help individuals and teams
-      reconnect with nature and each other.
-    </p>
-
-  </div>
-</section>
-
-
-<div class="section-divider"></div>
-
-
-   <!------Activities---------------->
-
-<section class="activities-section" id="activities">
-  <div class="section-container">
-
-    <h2 class="section-title">What Do We Do?</h2>
-
-    <!-- ACTIVITY 1 -->
-    <div class="activity-row">
-      <div class="activity-text">
-        <h3>Biking Adventures</h3>
-        <p>
-          Ride through scenic trails, mountain paths, and open landscapes designed for both
-          beginners and seasoned cyclists. Our biking adventures combine fitness, thrill,
-          and exploration.
-        </p>
-
-        <a href="biking.html" class="activity-link">
-          Explore our biking experiences →
-        </a>
-
-      </div>
-
-      <div class="activity-media">
-        <!-- Image or video -->
-        <img src="./assets/images/biking.png" alt="Biking Adventure">
-      </div>
-    </div>
-
-    <!-- ACTIVITY 2 (REVERSED) -->
-    <div class="activity-row reverse">
-      <div class="activity-text">
-        <h3>Hiking Experiences</h3>
-        <p>
-          Explore nature on foot through guided hikes that challenge the body and calm the mind.
-          From sunrise climbs to forest walks, our hikes are immersive and rewarding.
-        </p>
-
-        <a href="hiking.html" class="activity-link">
-          Explore our hiking experiences →
-        </a>
-
-      </div>
-
-      <div class="activity-media">
-        <img src="./assets/images/hiking.png" alt="Hiking Adventure">
-      </div>
-    </div>
-
-    <!-- ACTIVITY 3 -->
-    <div class="activity-row">
-      <div class="activity-text">
-        <h3>Team Building</h3>
-        <p>
-          Strengthen collaboration, trust, and leadership through purpose-driven outdoor team
-          building activities tailored for corporate teams and groups.
-        </p>
-
-        <a href="team-building.html" class="activity-link">
-          Check out out team building exercises →
-        </a>
-
-      </div>
-
-      <div class="activity-media">
-        <img src="./assets/images/team-building.png" alt="Team Building">
-      </div>
-    </div>
-
-  </div>
-</section>
-
-   <!-------Contact Section------------->
-
-<section id="contact" class="contact-section">
-
-  <div class="contact-container">
-
-    <!-- Contact Info -->
-    <div class="contact-info">
-      <h2>Let’s Explore Together</h2>
-      <p>
-        Ready for your next outdoor adventure or team experience?
-        Reach out and let’s plan something unforgettable with Trek & Tread.
+      <p class="about-text">
+        Trek & Tread Africa is an adventure-driven company dedicated to creating unforgettable
+        biking, hiking, and team-building experiences across Africa’s most breathtaking landscapes.
+        We blend exploration, wellness, and human connection to help individuals and teams
+        reconnect with nature and each other.
       </p>
-
-      <div class="contact-channels">
-
-        <a href="#" target="_blank">
-          <i class="fa-brands fa-instagram"></i>
-          Instagram
-        </a>
-
-        <a href="https://wa.me/254700000000" target="_blank">
-          <i class="fa-brands fa-whatsapp"></i>
-          WhatsApp
-        </a>
-
-        <a href="mailto:info@trekandtread.com">
-          <i class="fa-solid fa-envelope"></i>
-          Email
-        </a>
-
-        <a href="tel:+254700000000">
-          <i class="fa-solid fa-phone"></i>
-          Call
-        </a>
-
-      </div>
     </div>
+  </section>
 
-    <!-- Contact Form -->
-    <form class="contact-form">
-      <input type="text" placeholder="Your Name" required>
-      <input type="email" placeholder="Your Email" required>
-      <input type="text" placeholder="Group / Organization (Optional)">
-      <textarea rows="5" placeholder="Tell us what kind of experience you’re looking for..." required></textarea>
+  <div class="section-divider"></div>
 
-      <button type="submit">Send Message</button>
-    </form>
+  <!------ Activities ---------------->
+  <section class="activities-section" id="activities">
+    <div class="section-container">
 
-  </div>
+      <h2 class="section-title">What Do We Do?</h2>
 
-</section>
+      <div class="activity-row">
+        <div class="activity-text">
+          <h3>Biking Adventures</h3>
+          <p>
+            Ride through scenic trails, mountain paths, and open landscapes designed for both
+            beginners and seasoned cyclists.
+          </p>
+          <a href="biking.html" class="activity-link">Explore our biking experiences →</a>
+        </div>
 
+        <div class="activity-media">
+          <img src="./assets/images/biking.png" alt="Biking Adventure">
+        </div>
+      </div>
 
+      <div class="activity-row reverse">
+        <div class="activity-text">
+          <h3>Hiking Experiences</h3>
+          <p>
+            Explore nature on foot through guided hikes that challenge the body and calm the mind.
+          </p>
+          <a href="hiking.html" class="activity-link">Explore our hiking experiences →</a>
+        </div>
 
+        <div class="activity-media">
+          <img src="./assets/images/hiking.png" alt="Hiking Adventure">
+        </div>
+      </div>
+
+      <div class="activity-row">
+        <div class="activity-text">
+          <h3>Team Building</h3>
+          <p>
+            Strengthen collaboration, trust, and leadership through purpose-driven outdoor team
+            building activities.
+          </p>
+          <a href="team-building.html" class="activity-link">
+            Check out our team building exercises →
+          </a>
+        </div>
+
+        <div class="activity-media">
+          <img src="./assets/images/team-building.png" alt="Team Building">
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!------- Contact Section ----------->
+  <section id="contact" class="contact-section">
+    <div class="contact-container">
+
+      <div class="contact-info">
+        <h2>Let’s Explore Together</h2>
+        <p>
+          Ready for your next outdoor adventure or team experience?
+          Reach out and let’s plan something unforgettable.
+        </p>
+
+        <div class="contact-channels">
+          <a href="#"><i class="fa-brands fa-instagram"></i> Instagram</a>
+          <a href="https://wa.me/254700000000"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
+          <a href="mailto:info@trekandtread.com"><i class="fa-solid fa-envelope"></i> Email</a>
+          <a href="tel:+254700000000"><i class="fa-solid fa-phone"></i> Call</a>
+        </div>
+      </div>
+
+      <form class="contact-form">
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <input type="text" placeholder="Group / Organization (Optional)">
+        <textarea rows="5" placeholder="Tell us what kind of experience you’re looking for..." required></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+
+    </div>
+  </section>
 
   <script src="script.js"></script>
-
-
-<footer class="site-footer">
-
-  <div class="footer-container">
-
-    <!-- Brand -->
-    <div class="footer-brand">
-      <h3>Trek & Tread</h3>
-      <p>
-        Creating unforgettable outdoor adventures through biking,
-        hiking, and team experiences across Kenya.
-      </p>
-    </div>
-
-    <!-- Quick Links -->
-    <div class="footer-links">
-      <h4>Quick Links</h4>
-      <a href="#home">Home</a>
-      <a href="#about">About Us</a>
-      <a href="#activities">Activities</a>
-      <a href="#contact">Contact</a>
-    </div>
-
-    <!-- Activities -->
-    <div class="footer-links">
-      <h4>Activities</h4>
-      <a href="#">Biking</a>
-      <a href="#">Hiking</a>
-      <a href="#">Team Building</a>
-    </div>
-
-    <!-- Contact -->
-    <div class="footer-contact">
-      <h4>Contact</h4>
-
-      <p>
-        <i class="fa-solid fa-phone"></i>
-        +254 700 000 000
-      </p>
-
-      <p>
-        <i class="fa-solid fa-envelope"></i>
-        info@trekandtread.com
-      </p>
-
-      <p>
-        <i class="fa-brands fa-whatsapp"></i>
-        <a href="https://wa.me/254700000000" target="_blank">WhatsApp</a>
-      </p>
-
-    </div>
-
-  </div>
-
-  <div class="footer-bottom">
-    <p>© 2026 Trek & Tread. All rights reserved.</p>
-  </div>
-
-</footer>
-
 
 </body>
 </html>
